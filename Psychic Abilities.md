@@ -33,5 +33,6 @@ Reality is composed entirely of energy. Mystics, psychics, witches, and millions
 2. p = momentum
 3. m = rest mass
 4. c = speed of light
+
 $$E^2=p^2c^2+m^2c^4$$
 This happens because dealing with photons we have a rest mass of 0. This gives us $E=pc$ and is a more realistic representation of the manipulations we will be doing on our own. Most of you probably have zero or very little knowledge of physics, and this is okay. I am stopping with the equations here for now, and will slowly build upon them as we get deeper. I am not the first person to compare magick and physics, but these are relevant to us due to showing the relationship between mass and energy. We don't have many equations for spell work, but this can give us a better idea of how we got those equations if we eventually walk through it. We honestly probably won't see another equation pop up until we get into the meat of chaos theory, but for now this is all we need from real world science to understand how energy and mass are related. Your body and own energy being the mass in this situation. Eventually it could be reversed, but for now while talking about meditation and enhancing/opening up to your psychic abilities you are the mass.
