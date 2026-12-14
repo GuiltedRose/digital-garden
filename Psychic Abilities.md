@@ -4,16 +4,30 @@ tags:
 ---
 
 ## Clair Senses:
-- Clairvoyance -- Sight
-- Clairtangency -- Touch
-- Clairgustance -- Taste
-- Clairaudiance -- Hearing
-- Clairalience -- Smell
-- Clairempathy -- Emotional experiences
-- Clairsentience -- Physical sensations within body
-- Claircognizance -- Psychic knowing
+- Clairvoyance -> Sight
+- Clairtangency -> Touch
+- Clairgustance -> Taste
+- Clairaudiance -> Hearing
+- Clairalience -> Smell
+- Clairempathy -> Emotional experiences
+- Clairsentience -> Physical sensations within body
+- Claircognizance -> Psychic knowing
 
 From [[Psychic Witch]] pg. 74
+
+## Brainwave States:
+- Gamma -> $\gamma$ (38-42 Hz) 
+	This is the fastest brainwave state and was once thought to be random brain noise. Researchers have found that it is highly active when in universal love & transcendental states of consciousness associated with enlightenment.
+- Beta -> $\beta$ (12-28 Hz)
+	This state occurs while we are awake, alert, and concentrating on anything. This is the most common state we engage with as humans such as excitement, anxiety, stress, decision-making, critical thinking, and focused attention.
+- Alpha -> $\alpha$ (7.5-13 Hz)
+	This state occurs while relaxed, meditating, visualizing, and day dreaming. It has access to the subconscious mind and occurs when we are receiving information passively like learning. It is also the state most associated with psychic ability and has been linked to hypnosis.
+- Theta -> $\theta$ (4-7 Hz)
+	This occurs before and after sleep it is associated with light sleep, deep meditation deep dreaming, vivid imagery, and high levels of inner awareness. In this state we are completely oblivious to the outside world.
+- Delta -> $\delta$ (1-3 Hz)
+	This occurs in periods of deep dreamless sleep. It is associated with the deepest states of meditation. Healing and regenerating are associated with this state of consciousness which is why sleep can be deeply healing as well.
+
+From [[Psychic Witch]] pg. 88-90
 
 ## Notes on Psychic Abilities:
 
@@ -36,3 +50,5 @@ Reality is composed entirely of energy. Mystics, psychics, witches, and millions
 
 $$E^2=p^2c^2+m^2c^4$$
 This happens because dealing with photons we have a rest mass of 0. This gives us $E=pc$ and is a more realistic representation of the manipulations we will be doing on our own. Most of you probably have zero or very little knowledge of physics, and this is okay. I am stopping with the equations here for now, and will slowly build upon them as we get deeper. I am not the first person to compare magick and physics, but these are relevant to us due to showing the relationship between mass and energy. We don't have many equations for spell work, but this can give us a better idea of how we got those equations if we eventually walk through it. We honestly probably won't see another equation pop up until we get into the meat of chaos theory, but for now this is all we need from real world science to understand how energy and mass are related. Your body and own energy being the mass in this situation. Eventually it could be reversed, but for now while talking about meditation and enhancing/opening up to your psychic abilities you are the mass.
+
+ 
